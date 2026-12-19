@@ -1340,3 +1340,9 @@
                     }
                 });
             }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+        }
+    </script>
+</body>
+</html>
